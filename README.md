@@ -4,6 +4,7 @@ Hi ,I am a first year Bsc Computer Science student learning programming.
 This repository contains my beginner python and c practice programs.
 
 ## C programs 
+  -Basic 
   - Loops
   - Conditions 
   - Functions 
