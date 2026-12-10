@@ -1,3 +1,4 @@
+//To find area of rectangle 
 #include <stdio.h>
 
 int main()
