@@ -13,7 +13,7 @@ This repository contains my beginner python and c practice programs.
   - Pointers
   - Strings
   -Structures
-....Dynamic Memory allocation in c.
+  -Dynamic Memory allocation in c.
  
 
 
@@ -25,7 +25,5 @@ This repository contains my beginner python and c practice programs.
    - Small projects 
 
 ## Projects 
-  - Hello world
-  - Calculator 
   - Number guessing game
  
