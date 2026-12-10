@@ -8,8 +8,15 @@ This repository contains my beginner python and c practice programs.
   - Loops
   - Conditions 
   - Functions 
+  -Recursion 
   - Arrays
   - Pointers
+  - Strings
+  -Structures
+....Dynamic Memory allocation in c.
+ 
+
+
 
 ## What I am learning 
    - Python basics 
