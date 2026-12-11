@@ -7,15 +7,11 @@ int main()
     
 if(ch >= 97 && ch<=122)
 {
-
-        printf("This character is lowercase\n");
-
+    printf("This character is lowercase\n");
     }
 else
 {
-
          printf("This character not lowecase \n");
-
  }
     return 0;
 }
