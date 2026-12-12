@@ -1,4 +1,4 @@
-//Armstrong program
+//Check Whether a Number is an Armstrong Number
 #include <stdio.h>
 
 int main()
