@@ -1,0 +1,28 @@
+//Armstrong program
+#include <stdio.h>
+
+int main()
+ {
+  int n, original, rem, sum = 0;
+  printf("Enter a 3-digit number: ");
+    scanf("%d", &n);
+
+  original = n; // Store the original number
+    while (n > 0)
+ {
+   rem = n % 1 // Extract last  digit
+    sum = sum + (rem * rem * rem); // Add cube of digit
+    n = n / 10   // Remove last digit
+    }
+
+    if (sum == original)
+ {
+        printf("%d is an Armstrong Number.", original);
+    }
+ else 
+{
+        printf("%d is not an Armstrong Number.", original);
+    }
+
+  return 0;
+}
