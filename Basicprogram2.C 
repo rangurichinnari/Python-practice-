@@ -13,7 +13,8 @@ int main()
     
     printf("Fibonacci series up to %d terms:\n", n);
     //loop from 1 to n generate each term of series
-    for (i = 1; i <= n; i++)
+    
+   for (i = 1; i <= n; i++)
  {
        if (i == 1) 
 {
