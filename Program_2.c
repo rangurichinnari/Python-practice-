@@ -1,5 +1,6 @@
-#include <stdio.h>
+// C-Bank ATM Simulator
 
+#include <stdio.h>
 int main() 
 {
     int correctPin = 1234;
