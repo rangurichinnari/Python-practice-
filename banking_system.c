@@ -4,7 +4,7 @@
  * Description   : A menu-driven terminal ATM,    
               application demonstrating core C using.       control flow and looping constructs. 
  
-   -- (while, do-while,for,if-else, and switch-case) for PIN     authentication, balance inquiry, deposits, withdrawals, and session receipts.---
+   -- (while, do-while,for,if-else, and switch-case) for PIN authentication, balance inquiry, deposits, withdrawals, and session receipts.---
  ================×××××××=======
  */
 
